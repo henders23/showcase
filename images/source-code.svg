@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+  <rect width="1200" height="750" fill="#050506"/>
+  <g transform="translate(249 200)">
+    <path d="M13 3H4v30h9m15-30h9v30h-9" fill="none" stroke="#f3f4f6" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M20.5 12v12" fill="none" stroke="#8ab8f9" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="247" y="335" fill="#f3f4f6" font-size="74" font-weight="700" letter-spacing="-2.5">Source Code</text>
+    <text x="249" y="385" fill="#d1d5db" font-size="24">Practise using sources in academic writing.</text>
+    <text x="249" y="430" fill="#a9adb8" font-size="19">Read a short paragraph, answer one question about it, and see why.</text>
+    <rect x="249" y="468" width="152" height="58" rx="10" fill="#82b1f4"/>
+    <text x="325" y="504" text-anchor="middle" fill="#121b2a" font-size="19" font-weight="700">Start →</text>
+    <text x="249" y="572" fill="#969ba6" font-size="17">No sign-up. About three minutes per exercise.</text>
+  </g>
+</svg>
