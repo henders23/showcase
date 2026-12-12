@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="750" viewBox="0 0 1200 750">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#e6faf5"/><stop offset="1" stop-color="#deddf9"/></linearGradient></defs>
+<rect width="1200" height="750" fill="url(#bg)"/><circle cx="105" cy="690" r="350" fill="#a2e6d3" opacity=".32"/><circle cx="1110" cy="70" r="365" fill="#b7b5f1" opacity=".4"/>
+<g transform="translate(633 137)">
+<rect x="30" y="17" rx="32" width="410" height="444" fill="#233456" opacity=".12"/><rect rx="32" width="414" height="450" fill="#fff" stroke="#fff"/>
+<text x="37" y="66" fill="#5b6791" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4">SHARED TEXT</text>
+<path d="M39 103h323m-323 29h277m-277 29h317m-317 29h319m-319 29h284m-284 29h311m-311 29h243m-243 42h278m-278 29h318m-318 29h230" fill="none" stroke="#b0b8cf" stroke-width="8" stroke-linecap="round"/>
+<rect x="94" y="145" width="119" height="30" rx="6" fill="#adede0"/><rect x="159" y="262" width="123" height="29" rx="6" fill="#ddd5ff"/>
+<path d="M154 159c-62 40-103 40-145 45m225 73c64-15 102 7 142 52" fill="none" stroke="#647da3" stroke-width="3" stroke-dasharray="6 6"/>
+<g transform="translate(-84 199)"><rect width="192" height="86" rx="17" fill="#f7fffc" stroke="#7bc4b6" stroke-width="2"/><circle cx="25" cy="26" r="10" fill="#1c967e"/><path d="M46 27h114M21 51h131" stroke="#5b8e86" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="translate(300 326)"><rect width="191" height="90" rx="17" fill="#f8f5ff" stroke="#b8aaf3" stroke-width="2"/><circle cx="25" cy="26" r="10" fill="#7861c1"/><path d="M46 27h112M21 54h140" stroke="#8170b1" stroke-width="5" stroke-linecap="round"/></g>
+</g>
+<g font-family="Arial,sans-serif"><text x="100" y="272" font-size="22" letter-spacing="6" font-weight="bold" fill="#247e73">SHARED CLOSE READING</text><text x="92" y="390" font-family="Georgia,serif" font-size="103" fill="#192640">Analytica</text><path d="M101 429h85" stroke="#359788" stroke-width="4"/><text x="102" y="492" font-size="30" fill="#4b5c7b">Highlight. Discuss. Reveal.</text></g>
+</svg>
